@@ -1,0 +1,24 @@
+# Local configuration and personal data
+config.json
+reports.json
+planned_diaries.json
+progress.json
+date_tracker.csv
+local_browser_profile/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db

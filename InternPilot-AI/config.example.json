@@ -1,0 +1,58 @@
+{
+    "internship": {
+        "role": "Your Internship Role",
+        "start_date": "2026-01-01",
+        "end_date": "2026-03-31",
+        "daily_hours_default": 0
+    },
+    "activities": [
+        "Replace with a topic or activity you actually completed",
+        "Add another activity you actually completed"
+    ],
+    "portal": {
+        "url": "https://vtu.internyet.in/",
+        "skill_category": "Generative AI",
+        "existing_entry_dates": []
+    },
+    "automation": {
+        "calendar": {
+            "icon": [
+                1300,
+                322
+            ],
+            "month_dropdown": [
+                1103,
+                354
+            ],
+            "continue_button": [
+                1287,
+                361
+            ],
+            "reference_date": "2026-08-02",
+            "reference_day_position": [
+                1068,
+                427
+            ],
+            "cell_width": 20,
+            "cell_height": 25,
+            "saturday_x": 1188
+        },
+        "form": {
+            "first_field": [
+                960,
+                456
+            ],
+            "skill_result": [
+                955,
+                870
+            ],
+            "save_button": [
+                1274,
+                879
+            ],
+            "scroll_x": 1500,
+            "scroll_y": 600,
+            "scroll_steps": 4
+        }
+    }
+}
